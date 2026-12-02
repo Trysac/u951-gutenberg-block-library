@@ -9,7 +9,8 @@ WordPress sites ship custom blocks whose markup misses ARIA roles, alt text or k
 ## Installation
 
 ```bash
-composer require trysac/u951-gutenberg-block-library
+composer config repositories.u951-gutenberg-block-library vcs https://github.com/Trysac/u951-gutenberg-block-library
+composer require trysac/u951-gutenberg-block-library:dev-main
 ```
 
 ## Usage
