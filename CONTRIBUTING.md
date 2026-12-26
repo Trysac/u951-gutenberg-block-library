@@ -16,7 +16,7 @@ Thanks for helping improve `trysac/u951-gutenberg-block-library`.
 Use [Conventional Commits](https://www.conventionalcommits.org/):
 
 ```text
-feat: add strict mode to normalize()
+feat: add strict mode to the block parser
 fix: reject tab-only input
 docs: document the thrown exceptions
 ```

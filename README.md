@@ -6,6 +6,12 @@ Accessible server-rendered Gutenberg blocks with a WordPress block-grammar parse
 
 WordPress sites ship custom blocks whose markup misses ARIA roles, alt text or keyboard semantics, and editors see invalid-block warnings when saved markup drifts from the block code. This package provides a standalone implementation of the Gutenberg serialization grammar and a rendering layer that ensures accessible output, testable outside of a WordPress environment.
 
+## Scope and integration
+
+This is the logic core: PHP that parses, validates and renders the blocks. It is not a WordPress plugin and it has no
+editor JavaScript. In a plugin, register each block with `register_block_type` and call `Renderer` from its
+`render_callback`; the editor side is yours. It has not been tested inside WordPress.
+
 ## Installation
 
 ```bash
